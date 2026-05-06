@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - JAMIN JACKPOT 76</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="header">
+            <div class="user-greeting">
+                <span id="displayUsername">---</span>
+                <span class="badge" id="displayMode">Easy</span>
+            </div>
+            <div class="balance-card">
+                <span class="balance-label">SALDO</span>
+                <span class="balance-value" id="displayBalance">0</span>
+            </div>
+        </div>
+        
+        <div class="game-selector">
+            <button id="spinGameBtn" class="game-tab active">SLOT FRUIT</button>
+            <button id="pokerGameBtn" class="game-tab">POKER GUESS</button>
+        </div>
+        
+        <div id="gameContent" class="game-area"></div>
+        
+        <div class="action-buttons">
+            <button id="depositBtn" class="action-btn">DEPOSIT</button>
+            <button id="withdrawBtn" class="action-btn">WITHDRAW</button>
+            <button id="settingsBtn" class="action-btn">SETTINGS</button>
+            <button id="logoutBtn" class="action-btn logout">LOGOUT</button>
+        </div>
+    </div>
+    <script src="private.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

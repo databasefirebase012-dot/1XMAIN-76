@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Landing */
+.landing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
+    padding: 20px;
+}
+
+.landing-card {
+    text-align: center;
+    padding: 40px 30px;
+    background: rgba(0,0,0,0.8);
+    border-radius: 24px;
+    border: 1px solid #cc0000;
+    width: 100%;
+    max-width: 350px;
+}
+
+.landing-card h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #cc0000;
+}
+
+.landing-buttons {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+/* Auth */
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
+}
+
+.auth-box {
+    background: #111;
+    padding: 35px 25px;
+    border-radius: 20px;
+    border: 1px solid #cc0000;
+    width: 100%;
+    max-width: 340px;
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #cc0000;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #cc0000;
+}
+
+.auth-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+}
+
+.auth-link a {
+    color: #cc0000;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #cc0000;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 1px solid #cc0000;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Dashboard */
+.app-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: 25px;
+}
+
+.user-greeting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.badge {
+    background: #1a1a1a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #cc0000;
+    border: 1px solid #cc0000;
+}
+
+.balance-card {
+    background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #cc0000;
+}
+
+.balance-label {
+    font-size: 12px;
+    color: #888;
+}
+
+.balance-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #cc0000;
+    display: block;
+    margin-top: 5px;
+}
+
+.game-selector {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    background: #111;
+    padding: 5px;
+    border-radius: 16px;
+}
+
+.game-tab {
+    flex: 1;
+    padding: 12px;
+    background: transparent;
+    border: none;
+    color: #888;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.game-tab.active {
+    background: #cc0000;
+    color: white;
+}
+
+.game-area {
+    background: #111;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    min-height: 300px;
+}
+
+.action-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.action-btn {
+    background: #1a1a1a;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.action-btn.logout {
+    background: #2a0000;
+    color: #cc0000;
+    border: 1px solid #cc0000;
+}
+
+/* Game */
+.slot-machine {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.slot-reel {
+    width: 80px;
+    height: 80px;
+    background: #1a1a1a;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+    border: 1px solid #cc0000;
+}
+
+.game-button {
+    background: #cc0000;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.poker-card {
+    width: 100%;
+    height: 150px;
+    background: #1a1a1a;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 20px 0;
+    border: 1px solid #cc0000;
+}
+
+.poker-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.poker-buttons button {
+    flex: 1;
+    background: #1a1a1a;
+    border: 1px solid #cc0000;
+    padding: 12px;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+}
+
+.result-text {
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.result-win {
+    background: rgba(0,204,0,0.1);
+    color: #00cc00;
+}
+
+.result-lose {
+    background: rgba(204,0,0,0.1);
+    color: #cc0000;
+}
+
+@media (max-width: 480px) {
+    .slot-reel {
+        width: 70px;
+        height: 70px;
+        font-size: 32px;
+    }
+}

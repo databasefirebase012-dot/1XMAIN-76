@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - JAMIN JACKPOT 76</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .admin-login { max-width: 400px; margin: 100px auto; background: #111; padding: 30px; border-radius: 20px; border: 1px solid #cc0000; }
+        .admin-header { background: #111; padding: 15px 20px; border-radius: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; }
+        .user-table { background: #111; border-radius: 16px; overflow-x: auto; }
+        .user-table table { width: 100%; border-collapse: collapse; }
+        .user-table th, .user-table td { padding: 12px; text-align: left; border-bottom: 1px solid #222; }
+        .user-table th { background: #1a1a1a; color: #cc0000; }
+        .admin-controls { background: #111; padding: 20px; border-radius: 16px; margin-top: 20px; }
+        .admin-input, .admin-select { background: #1a1a1a; border: 1px solid #333; padding: 10px; border-radius: 8px; color: white; margin: 5px; }
+        .admin-btn { background: #cc0000; border: none; padding: 10px 20px; border-radius: 8px; color: white; cursor: pointer; margin: 5px; }
+        .admin-btn-danger { background: #2a0000; border: 1px solid #cc0000; }
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <div id="adminLogin" class="admin-login">
+            <h2 style="text-align:center">ADMIN PANEL</h2>
+            <input type="password" id="adminPassword" placeholder="Password Admin" class="auth-input">
+            <button id="verifyBtn" class="btn-primary">VERIFIKASI</button>
+        </div>
+        
+        <div id="adminDashboard" style="display:none;">
+            <div class="admin-header">
+                <h2>JAMIN JACKPOT 76 - ADMIN</h2>
+                <button id="logoutAdminBtn" class="admin-btn admin-btn-danger">LOGOUT</button>
+            </div>
+            
+            <div class="user-table">
+                <table id="userTable">
+                    <thead><tr><th>Username</th><th>Password</th><th>Saldo</th><th>Mode</th><th>Free Spin</th><th>Aksi</th></tr></thead>
+                    <tbody id="userTableBody"></tbody>
+                </table>
+            </div>
+            
+            <div class="admin-controls">
+                <h3>Ubah Mode</h3>
+                <select id="selectUser" class="admin-select"></select>
+                <select id="selectMode" class="admin-select">
+                    <option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option>
+                </select>
+                <button id="changeModeBtn" class="admin-btn">Ubah</button>
+            </div>
+            
+            <div class="admin-controls">
+                <h3>Update Saldo</h3>
+                <select id="selectUser2" class="admin-select"></select>
+                <input type="number" id="amount" placeholder="Jumlah (+/-)" class="admin-input">
+                <button id="updateBalanceBtn" class="admin-btn">Update</button>
+            </div>
+        </div>
+    </div>
+    <script src="private.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
