@@ -1,16 +1,3 @@
 {
-  "routes": [
-    {
-      "src": "/private.js",
-      "dest": "/private.js",
-      "headers": {
-        "Cache-Control": "no-store, max-age=0",
-        "X-Content-Type-Options": "nosniff"
-      }
-    },
-    {
-      "src": "/(.*)",
-      "dest": "/$1"
-    }
-  ]
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
