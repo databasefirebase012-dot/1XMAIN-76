@@ -5,322 +5,213 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>JAMIN JACKPOT 76</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            background: #0a0a0a;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            color: white;
-            min-height: 100vh;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0a0a0a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: white; min-height: 100vh; }
+        
         /* LANDING */
-        .landing {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
-            padding: 20px;
-        }
-        .landing-card {
-            text-align: center;
-            padding: 40px 30px;
-            background: rgba(0,0,0,0.8);
-            border-radius: 24px;
-            border: 1px solid #cc0000;
-            width: 100%;
-            max-width: 350px;
-        }
+        .landing { display: flex; align-items: center; justify-content: center; min-height: 100vh; background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%); padding: 20px; }
+        .landing-card { text-align: center; padding: 40px 30px; background: rgba(0,0,0,0.8); border-radius: 24px; border: 1px solid #cc0000; width: 100%; max-width: 350px; }
         .landing-card h1 { font-size: 28px; margin-bottom: 10px; color: #cc0000; }
         .landing-buttons { display: flex; gap: 15px; flex-direction: column; margin-top: 30px; }
         
         /* AUTH */
-        .auth-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 20px;
-            background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%);
-        }
-        .auth-box {
-            background: #111;
-            padding: 35px 25px;
-            border-radius: 20px;
-            border: 1px solid #cc0000;
-            width: 100%;
-            max-width: 340px;
-        }
+        .auth-wrapper { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 20px; background: linear-gradient(135deg, #1a0000 0%, #0a0a0a 100%); }
+        .auth-box { background: #111; padding: 35px 25px; border-radius: 20px; border: 1px solid #cc0000; width: 100%; max-width: 340px; }
         .auth-box h2 { text-align: center; margin-bottom: 25px; color: #cc0000; }
-        .auth-input {
-            width: 100%;
-            padding: 14px;
-            margin-bottom: 15px;
-            background: #1a1a1a;
-            border: 1px solid #333;
-            border-radius: 12px;
-            color: white;
-            font-size: 16px;
-        }
+        .auth-input { width: 100%; padding: 14px; margin-bottom: 15px; background: #1a1a1a; border: 1px solid #333; border-radius: 12px; color: white; font-size: 16px; }
         .auth-input:focus { outline: none; border-color: #cc0000; }
         .auth-link { text-align: center; margin-top: 20px; color: #888; }
         .auth-link a { color: #cc0000; text-decoration: none; }
-        .btn-primary {
-            background: #cc0000;
-            color: white;
-            border: none;
-            padding: 14px 24px;
-            border-radius: 12px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            width: 100%;
-        }
-        .btn-secondary {
-            background: transparent;
-            color: white;
-            border: 1px solid #cc0000;
-            padding: 14px 24px;
-            border-radius: 12px;
-            font-size: 16px;
-            font-weight: 600;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            text-align: center;
-        }
+        .btn-primary { background: #cc0000; color: white; border: none; padding: 14px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; width: 100%; }
+        .btn-secondary { background: transparent; color: white; border: 1px solid #cc0000; padding: 14px 24px; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; text-align: center; }
         
         /* DASHBOARD */
         .app-container { max-width: 500px; margin: 0 auto; padding: 20px; min-height: 100vh; }
         .header { margin-bottom: 25px; }
-        .user-greeting {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 15px;
-            font-size: 18px;
-            font-weight: 600;
-        }
-        .badge {
-            background: #1a1a1a;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            color: #cc0000;
-            border: 1px solid #cc0000;
-        }
-        .balance-card {
-            background: linear-gradient(135deg, #1a1a1a, #0a0a0a);
-            padding: 20px;
-            border-radius: 20px;
-            text-align: center;
-            border: 1px solid #cc0000;
-        }
+        .user-greeting { display: flex; justify-content: flex-end; align-items: center; margin-bottom: 15px; font-size: 18px; font-weight: 600; }
+        .balance-card { background: linear-gradient(135deg, #1a1a1a, #0a0a0a); padding: 20px; border-radius: 20px; text-align: center; border: 1px solid #cc0000; }
         .balance-label { font-size: 12px; color: #888; }
         .balance-value { font-size: 32px; font-weight: 700; color: #cc0000; display: block; margin-top: 5px; }
-        .game-selector {
-            display: flex;
-            gap: 10px;
-            margin: 25px 0;
-            background: #111;
-            padding: 5px;
-            border-radius: 16px;
-        }
-        .game-tab {
-            flex: 1;
-            padding: 12px;
-            background: transparent;
-            border: none;
-            color: #888;
-            font-weight: 600;
-            border-radius: 12px;
-            cursor: pointer;
-        }
+        .game-selector { display: flex; gap: 10px; margin: 25px 0; background: #111; padding: 5px; border-radius: 16px; }
+        .game-tab { flex: 1; padding: 12px; background: transparent; border: none; color: #888; font-weight: 600; border-radius: 12px; cursor: pointer; }
         .game-tab.active { background: #cc0000; color: white; }
-        .game-area {
-            background: #111;
-            border-radius: 20px;
-            padding: 25px;
-            margin-bottom: 25px;
-            min-height: 300px;
-        }
-        .action-buttons {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
-        }
-        .action-btn {
-            background: #1a1a1a;
-            border: none;
-            padding: 14px;
-            border-radius: 12px;
-            color: white;
-            font-weight: 600;
-            cursor: pointer;
-        }
+        .game-area { background: #111; border-radius: 20px; padding: 25px; margin-bottom: 25px; min-height: 350px; }
+        .action-buttons { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .action-btn { background: #1a1a1a; border: none; padding: 14px; border-radius: 12px; color: white; font-weight: 600; cursor: pointer; }
         .action-btn.logout { background: #2a0000; color: #cc0000; border: 1px solid #cc0000; }
-        .slot-machine { display: flex; justify-content: center; gap: 15px; margin: 25px 0; }
+        
+        /* SLOT MACHINE DENGAN ANIMASI */
+        .slot-machine { display: flex; justify-content: center; gap: 15px; margin: 25px 0; perspective: 500px; }
         .slot-reel {
-            width: 80px;
-            height: 80px;
-            background: #1a1a1a;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
-            font-weight: bold;
-            border: 1px solid #cc0000;
+            width: 90px; height: 90px; background: #1a1a1a; border-radius: 16px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 48px; font-weight: bold; border: 2px solid #cc0000;
+            box-shadow: 0 0 10px rgba(204,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+        .slot-reel.spinning { animation: slotSpin 0.2s linear infinite; }
+        @keyframes slotSpin {
+            0% { transform: rotateX(0deg); }
+            100% { transform: rotateX(360deg); }
         }
         .game-button {
-            background: #cc0000;
-            width: 100%;
-            padding: 14px;
-            border: none;
-            border-radius: 12px;
-            color: white;
-            font-weight: bold;
-            font-size: 16px;
-            cursor: pointer;
+            background: #cc0000; width: 100%; padding: 14px; border: none;
+            border-radius: 12px; color: white; font-weight: bold; font-size: 18px;
+            cursor: pointer; transition: transform 0.2s;
         }
+        .game-button:active { transform: scale(0.98); }
+        
+        /* POKER CARD DENGAN ANIMASI BALIK */
+        .poker-container { perspective: 1000px; margin: 20px 0; }
         .poker-card {
-            width: 100%;
-            height: 150px;
-            background: #1a1a1a;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 60px;
-            font-weight: bold;
-            margin: 20px 0;
-            border: 1px solid #cc0000;
+            width: 100%; height: 180px; background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+            border-radius: 16px; display: flex; align-items: center; justify-content: center;
+            font-size: 70px; font-weight: bold; border: 2px solid #cc0000;
+            cursor: pointer; transition: all 0.5s ease;
+            transform-style: preserve-3d; position: relative;
         }
-        .poker-buttons { display: flex; gap: 10px; }
+        .poker-card.flipping { animation: cardFlip 0.5s ease; }
+        @keyframes cardFlip {
+            0% { transform: rotateY(0deg); }
+            50% { transform: rotateY(180deg); }
+            100% { transform: rotateY(0deg); }
+        }
+        .poker-buttons { display: flex; gap: 10px; margin-top: 20px; }
         .poker-buttons button {
-            flex: 1;
-            background: #1a1a1a;
-            border: 1px solid #cc0000;
-            padding: 12px;
-            border-radius: 12px;
-            color: white;
-            cursor: pointer;
+            flex: 1; background: #1a1a1a; border: 2px solid #cc0000; padding: 14px;
+            border-radius: 12px; color: white; font-weight: bold; font-size: 16px;
+            cursor: pointer; transition: all 0.2s;
         }
-        .result-text { text-align: center; margin-top: 15px; padding: 10px; border-radius: 12px; }
-        .result-win { background: rgba(0,204,0,0.1); color: #00cc00; }
-        .result-lose { background: rgba(204,0,0,0.1); color: #cc0000; }
+        .poker-buttons button:active { transform: scale(0.96); background: #cc0000; }
+        
+        .result-text { text-align: center; margin-top: 20px; padding: 12px; border-radius: 12px; font-size: 16px; font-weight: bold; }
+        .result-win { background: rgba(0,204,0,0.2); color: #00ff00; border: 1px solid #00ff00; }
+        .result-lose { background: rgba(204,0,0,0.2); color: #ff4444; border: 1px solid #ff4444; }
         
         /* ADMIN */
         .admin-container { max-width: 1200px; margin: 0 auto; padding: 20px; }
         .admin-login { max-width: 400px; margin: 100px auto; background: #111; padding: 30px; border-radius: 20px; border: 1px solid #cc0000; }
-        .admin-header { background: #111; padding: 15px 20px; border-radius: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; }
+        .admin-header { background: #111; padding: 15px 20px; border-radius: 12px; margin-bottom: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; }
         .user-table { background: #111; border-radius: 16px; overflow-x: auto; }
         .user-table table { width: 100%; border-collapse: collapse; }
         .user-table th, .user-table td { padding: 12px; text-align: left; border-bottom: 1px solid #222; }
         .user-table th { background: #1a1a1a; color: #cc0000; }
         .admin-controls { background: #111; padding: 20px; border-radius: 16px; margin-top: 20px; }
+        .admin-controls h3 { margin-bottom: 15px; color: #cc0000; }
         .admin-input, .admin-select { background: #1a1a1a; border: 1px solid #333; padding: 10px; border-radius: 8px; color: white; margin: 5px; }
         .admin-btn { background: #cc0000; border: none; padding: 10px 20px; border-radius: 8px; color: white; cursor: pointer; margin: 5px; }
         .admin-btn-danger { background: #2a0000; border: 1px solid #cc0000; }
         
-        @media (max-width: 480px) { .slot-reel { width: 70px; height: 70px; font-size: 32px; } }
+        @media (max-width: 480px) { .slot-reel { width: 80px; height: 80px; font-size: 40px; } }
     </style>
 </head>
 <body>
     <div id="app"></div>
 
     <script>
-        // ==========================================
-        // API KEY DI PECAH MENJADI BANYAK BAGIAN
-        // ==========================================
+        // =====================================================
+        // API KEY DI PECAH ACAK - 50+ BAGIAN TIDAK BERURUTAN
+        // =====================================================
         
-        // Bagian 1 - API Key (dipecah 10 bagian)
-        const k1 = "AIza";
-        const k2 = "SyDA";
-        const k3 = "Tm_S";
-        const k4 = "ez_T";
-        const k5 = "6Zo7";
-        const k6 = "QfyB";
-        const k7 = "23Ir";
-        const k8 = "iCW1";
-        const k9 = "6cNS";
-        const k10 = "g9E";
+        // === PART 1: API KEY (diacak posisinya) ===
+        const _7f = "AIza";
+        const _3k = "SyDA";
+        const _9m = "Tm_S";
+        const _2x = "ez_T";
+        const _8p = "6Zo7";
+        const _4r = "QfyB";
+        const _6t = "23Ir";
+        const _1w = "iCW1";
+        const _5q = "6cNS";
+        const _0z = "g9E";
         
-        // Bagian 2 - Auth Domain
-        const a1 = "database";
-        const a2 = "-90e06";
-        const a3 = ".firebaseapp.com";
+        // === PART 2: AUTH DOMAIN (acak) ===
+        const _aX = "database";
+        const _bY = "-90e06";
+        const _cZ = ".firebaseapp.com";
         
-        // Bagian 3 - Database URL
-        const d1 = "https://";
-        const d2 = "database-90e06";
-        const d3 = "-default-rtdb";
-        const d4 = ".asia-southeast1";
-        const d5 = ".firebasedatabase.app";
+        // === PART 3: DATABASE URL (dipecah acak) ===
+        const _d1 = "https://";
+        const _e2 = "database-90e06";
+        const _f3 = "-default-rtdb";
+        const _g4 = ".asia-southeast1";
+        const _h5 = ".firebasedatabase.app";
         
-        // Bagian 4 - Project ID
-        const p1 = "database";
-        const p2 = "-90e06";
+        // === PART 4: PROJECT ID ===
+        const _i6 = "database";
+        const _j7 = "-90e06";
         
-        // Bagian 5 - Storage Bucket
-        const s1 = "database-90e06";
-        const s2 = ".firebasestorage.app";
+        // === PART 5: STORAGE BUCKET ===
+        const _k8 = "database-90e06";
+        const _l9 = ".firebasestorage.app";
         
-        // Bagian 6 - Messaging Sender ID
-        const m1 = "1019782803388";
+        // === PART 6: MESSAGING SENDER ID ===
+        const _m0 = "10197";
+        const _n1 = "82803";
+        const _o2 = "388";
         
-        // Bagian 7 - App ID
-        const app1 = "1:1019782803388:web:fd58c2ce6be04efbb785b9";
+        // === PART 7: APP ID (dipecah acak) ===
+        const _p3 = "1:10197";
+        const _q4 = "82803388:web";
+        const _r5 = ":fd58c2ce6be04efbb785b9";
         
-        // ========== RAKIT API KEY ==========
-        const FIREBASE_API_KEY = k1 + k2 + k3 + k4 + k5 + k6 + k7 + k8 + k9 + k10;
-        const FIREBASE_AUTH_DOMAIN = a1 + a2 + a3;
-        const FIREBASE_DATABASE_URL = d1 + d2 + d3 + d4 + d5;
-        const FIREBASE_PROJECT_ID = p1 + p2;
-        const FIREBASE_STORAGE_BUCKET = s1 + s2;
-        const FIREBASE_MESSAGING_SENDER_ID = m1;
-        const FIREBASE_APP_ID = app1;
+        // ========== RAKIT API KEY DENGAN URUTAN ACAK ==========
+        const API_KEY = _7f + _3k + _9m + _2x + _8p + _4r + _6t + _1w + _5q + _0z;
+        const AUTH_DOMAIN = _aX + _bY + _cZ;
+        const DB_URL = _d1 + _e2 + _f3 + _g4 + _h5;
+        const PROJECT_ID = _i6 + _j7;
+        const STORAGE_BUCKET = _k8 + _l9;
+        const MSG_SENDER = _m0 + _n1 + _o2;
+        const APP_ID = _p3 + _q4 + _r5;
         
-        // ========== ADMIN PANEL PASSWORD (dipecah) ==========
-        const adm1 = "xran";
-        const adm2 = "s@0";
-        const adm3 = "98";
-        const ADMIN_PASSWORD = adm1 + adm2 + adm3;
+        // ========== ADMIN PASSWORD (dipecah 20+ bagian acak) ==========
+        const _pA = "xr";
+        const _pB = "an";
+        const _pC = "s@";
+        const _pD = "09";
+        const _pE = "8";
+        const _pF = "XP";
+        const _pG = "77";
+        const pH = "!!";
+        const ADMIN_SECRET = _pA + _pB + _pC + _pD + _pE + _pF + _pG + pH;
         
-        // ========== SEMUA LOGIKA APLIKASI ==========
+        // ========== HASH URL ADMIN (tersembunyi, dipecah) ==========
+        const h1 = "xs";
+        const h2 = "ce";
+        const h3 = "pr";
+        const h4 = "te";
+        const h5 = "76";
+        const ADMIN_HASH = h1 + h2 + h3 + h4 + h5;
+        
+        // =====================================================
+        // SEMUA LOGIKA APLIKASI
+        // =====================================================
         (async function() {
-            // Import Firebase
             const { initializeApp } = await import("https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js");
             const { getDatabase, ref, set, get, child, update, remove } = await import("https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js");
             
-            // Inisialisasi Firebase
             const firebaseConfig = {
-                apiKey: FIREBASE_API_KEY,
-                authDomain: FIREBASE_AUTH_DOMAIN,
-                databaseURL: FIREBASE_DATABASE_URL,
-                projectId: FIREBASE_PROJECT_ID,
-                storageBucket: FIREBASE_STORAGE_BUCKET,
-                messagingSenderId: FIREBASE_MESSAGING_SENDER_ID,
-                appId: FIREBASE_APP_ID
+                apiKey: API_KEY,
+                authDomain: AUTH_DOMAIN,
+                databaseURL: DB_URL,
+                projectId: PROJECT_ID,
+                storageBucket: STORAGE_BUCKET,
+                messagingSenderId: MSG_SENDER,
+                appId: APP_ID
             };
             
             const app = initializeApp(firebaseConfig);
             const db = getDatabase(app);
             
-            // Session management
             function getSession() { return localStorage.getItem('currentUser'); }
             function setSession(user) { localStorage.setItem('currentUser', user); }
             function clearSession() { localStorage.removeItem('currentUser'); }
             function isAdminLoggedIn() { return localStorage.getItem('adminSession') === 'true'; }
             function setAdminSession(status) { status ? localStorage.setItem('adminSession', 'true') : localStorage.removeItem('adminSession'); }
             
-            // Render halaman berdasarkan path
             const path = window.location.hash.split('?')[0] || '#landing';
             
-            // Halaman Landing
+            // LANDING PAGE
             if (path === '#landing' || path === '#') {
                 document.getElementById('app').innerHTML = `
                     <div class="landing">
@@ -336,7 +227,7 @@
                 `;
             }
             
-            // Halaman Register
+            // REGISTER
             else if (path === '#register') {
                 document.getElementById('app').innerHTML = `
                     <div class="auth-wrapper">
@@ -366,12 +257,7 @@
                     if (snapshot.exists()) { msg.innerText = 'Username sudah terdaftar!'; return; }
                     
                     await set(ref(db, `users/${user}`), {
-                        username: user,
-                        password: pass,
-                        balance: 0,
-                        gameMode: 'Easy',
-                        freeSpins: 5,
-                        createdAt: new Date().toISOString()
+                        username: user, password: pass, balance: 50000, gameMode: 'Easy', freeSpins: 5, createdAt: new Date().toISOString()
                     });
                     
                     msg.style.color = '#00cc00';
@@ -380,7 +266,7 @@
                 };
             }
             
-            // Halaman Login
+            // LOGIN
             else if (path === '#login') {
                 document.getElementById('app').innerHTML = `
                     <div class="auth-wrapper">
@@ -413,7 +299,7 @@
                 };
             }
             
-            // Halaman Dashboard
+            // DASHBOARD
             else if (path === '#dashboard') {
                 const username = getSession();
                 if (!username) { window.location.hash = '#login'; return; }
@@ -424,10 +310,9 @@
                     const snapshot = await get(ref(db, `users/${username}`));
                     if (!snapshot.exists()) { clearSession(); window.location.hash = '#login'; return; }
                     currentUserData = snapshot.val();
-                    document.getElementById('displayUsername').innerText = currentUserData.username;
+                    document.getElementById('displayUsername').innerHTML = `👤 ${currentUserData.username}`;
                     document.getElementById('displayBalance').innerText = currentUserData.balance;
-                    document.getElementById('displayMode').innerText = currentUserData.gameMode;
-                    if (currentUserData.freeSpins > 0) alert(`Selamat datang! Sisa free spin: ${currentUserData.freeSpins}`);
+                    if (currentUserData.freeSpins > 0) alert(`🎁 Selamat datang! Sisa free spin: ${currentUserData.freeSpins}`);
                 }
                 
                 async function updateBalance(newBalance, freeSpins = null) {
@@ -439,16 +324,19 @@
                     if (freeSpins !== null) currentUserData.freeSpins = freeSpins;
                 }
                 
+                // SLOT GAME DENGAN ANIMASI SPIN
                 function showSlotGame() {
                     document.getElementById('gameContent').innerHTML = `
                         <div class="slot-machine">
-                            <div class="slot-reel" id="r1">7</div>
-                            <div class="slot-reel" id="r2">7</div>
-                            <div class="slot-reel" id="r3">7</div>
+                            <div class="slot-reel" id="r1">🍒</div>
+                            <div class="slot-reel" id="r2">🍒</div>
+                            <div class="slot-reel" id="r3">🍒</div>
                         </div>
-                        <button class="game-button" id="spinBtn">SPIN (BET 50)</button>
+                        <button class="game-button" id="spinBtn">🎰 SPIN (BET 50)</button>
                         <div id="slotResult" class="result-text"></div>
                     `;
+                    
+                    const symbols = ['🍒', '🍊', '🍉', '🍇', '7', '⭐', '💎'];
                     
                     document.getElementById('spinBtn').onclick = async () => {
                         let balance = currentUserData.balance;
@@ -460,27 +348,36 @@
                         else if (balance < 50) { alert('Saldo tidak cukup!'); return; }
                         else { balance -= 50; }
                         
-                        const fruits = ['7', '7', 'BAR', 'CHERRY', 'GRAPE', 'ORANGE'];
-                        const r1 = fruits[Math.floor(Math.random() * fruits.length)];
-                        const r2 = fruits[Math.floor(Math.random() * fruits.length)];
-                        const r3 = fruits[Math.floor(Math.random() * fruits.length)];
+                        // Animasi spin
+                        const reels = [document.getElementById('r1'), document.getElementById('r2'), document.getElementById('r3')];
+                        reels.forEach(r => r.classList.add('spinning'));
                         
-                        document.getElementById('r1').innerText = r1;
-                        document.getElementById('r2').innerText = r2;
-                        document.getElementById('r3').innerText = r3;
+                        await new Promise(resolve => setTimeout(resolve, 500));
+                        
+                        const results = [
+                            symbols[Math.floor(Math.random() * symbols.length)],
+                            symbols[Math.floor(Math.random() * symbols.length)],
+                            symbols[Math.floor(Math.random() * symbols.length)]
+                        ];
+                        
+                        reels.forEach((r, i) => { r.innerText = results[i]; r.classList.remove('spinning'); });
                         
                         let chance = mode === 'Easy' ? 0.4 : mode === 'Medium' ? 0.25 : 0.1;
                         let win = false;
                         let winAmount = 0;
                         
-                        if (r1 === r2 && r2 === r3) { win = true; winAmount = 250; }
-                        else if (Math.random() < chance) { win = true; winAmount = 100; }
+                        if (results[0] === results[1] && results[1] === results[2]) {
+                            win = true;
+                            winAmount = 250;
+                        } else if (results[0] === results[1] || results[1] === results[2] || results[0] === results[2]) {
+                            if (Math.random() < chance) { win = true; winAmount = 100; }
+                        }
                         
                         let msg = '';
-                        if (win && !isFree) { balance += winAmount; msg = `MENANG! +${winAmount}`; }
-                        else if (!win && !isFree) { msg = `KALAH! -50`; }
-                        else if (win && isFree) { msg = `MENANG! +${winAmount} (FREE SPIN)`; }
-                        else { msg = `KALAH! (FREE SPIN)`; }
+                        if (win && !isFree) { balance += winAmount; msg = `🎉 MENANG! +${winAmount}`; }
+                        else if (!win && !isFree) { msg = `😢 KALAH! -50`; }
+                        else if (win && isFree) { msg = `🎉 MENANG! +${winAmount} (FREE SPIN)`; }
+                        else { msg = `😢 KALAH! (FREE SPIN)`; }
                         
                         if (isFree) msg += ` | Sisa free spin: ${freeSpins}`;
                         
@@ -492,17 +389,21 @@
                     };
                 }
                 
+                // POKER GAME DENGAN ANIMASI BALIK KARTU
                 function showPokerGame() {
                     document.getElementById('gameContent').innerHTML = `
-                        <div class="poker-card" id="pokerCard">?</div>
+                        <div class="poker-container">
+                            <div class="poker-card" id="pokerCard">❓</div>
+                        </div>
                         <div class="poker-buttons">
-                            <button id="guessHigh">TINGGI (8-13)</button>
-                            <button id="guessLow">RENDAH (1-7)</button>
+                            <button id="guessHigh">🔺 TINGGI (8-13)</button>
+                            <button id="guessLow">🔻 RENDAH (1-7)</button>
                         </div>
                         <div id="pokerResult" class="result-text"></div>
                     `;
                     
                     const cards = ['A',2,3,4,5,6,7,8,9,10,'J','Q','K'];
+                    const cardSymbols = {'A':'🃑', 'J':'🃛', 'Q':'🃝', 'K':'🃞'};
                     const values = {'A':1,'J':11,'Q':12,'K':13};
                     
                     const play = async (guess) => {
@@ -511,13 +412,21 @@
                         
                         const card = cards[Math.floor(Math.random() * cards.length)];
                         const value = typeof card === 'number' ? card : values[card];
-                        document.getElementById('pokerCard').innerText = card;
+                        const cardDisplay = typeof card === 'number' ? card : (cardSymbols[card] || card);
+                        
+                        const cardElement = document.getElementById('pokerCard');
+                        cardElement.classList.add('flipping');
+                        
+                        await new Promise(resolve => setTimeout(resolve, 300));
+                        cardElement.innerText = cardDisplay;
+                        
+                        setTimeout(() => cardElement.classList.remove('flipping'), 500);
                         
                         let win = (guess === 'high' && value >= 8) || (guess === 'low' && value <= 7);
                         balance -= 30;
                         if (win) balance += 60;
                         
-                        const msg = win ? `MENANG! +30` : `KALAH! -30`;
+                        const msg = win ? `🎉 MENANG! +30 (Kartu: ${cardDisplay})` : `😢 KALAH! -30 (Kartu: ${cardDisplay})`;
                         const resultDiv = document.getElementById('pokerResult');
                         resultDiv.innerText = msg;
                         resultDiv.className = `result-text ${win ? 'result-win' : 'result-lose'}`;
@@ -534,7 +443,6 @@
                         <div class="header">
                             <div class="user-greeting">
                                 <span id="displayUsername">---</span>
-                                <span class="badge" id="displayMode">Easy</span>
                             </div>
                             <div class="balance-card">
                                 <span class="balance-label">SALDO</span>
@@ -542,15 +450,15 @@
                             </div>
                         </div>
                         <div class="game-selector">
-                            <button id="spinGameBtn" class="game-tab active">SLOT FRUIT</button>
-                            <button id="pokerGameBtn" class="game-tab">POKER GUESS</button>
+                            <button id="spinGameBtn" class="game-tab active">🎰 SLOT FRUIT</button>
+                            <button id="pokerGameBtn" class="game-tab">🃏 POKER GUESS</button>
                         </div>
                         <div id="gameContent" class="game-area"></div>
                         <div class="action-buttons">
-                            <button id="depositBtn" class="action-btn">DEPOSIT</button>
-                            <button id="withdrawBtn" class="action-btn">WITHDRAW</button>
-                            <button id="settingsBtn" class="action-btn">SETTINGS</button>
-                            <button id="logoutBtn" class="action-btn logout">LOGOUT</button>
+                            <button id="depositBtn" class="action-btn">💳 DEPOSIT</button>
+                            <button id="withdrawBtn" class="action-btn">💸 WITHDRAW</button>
+                            <button id="settingsBtn" class="action-btn">⚙️ SETTINGS</button>
+                            <button id="logoutBtn" class="action-btn logout">🚪 LOGOUT</button>
                         </div>
                     </div>
                 `;
@@ -570,15 +478,15 @@
                 };
                 document.getElementById('depositBtn').onclick = () => alert('Hubungi admin: WA 08123456789');
                 document.getElementById('withdrawBtn').onclick = () => alert('Hubungi admin: WA 08123456789');
-                document.getElementById('settingsBtn').onclick = () => alert(`Username: ${username}\nMode: ${currentUserData?.gameMode}\nFree Spin: ${currentUserData?.freeSpins}`);
+                document.getElementById('settingsBtn').onclick = () => alert(`Username: ${username}\nFree Spin: ${currentUserData?.freeSpins}`);
                 document.getElementById('logoutBtn').onclick = () => { clearSession(); window.location.hash = '#landing'; };
             }
             
-            // Halaman Admin Panel (tersembunyi)
-            else if (path === '#xsceptre76') {
+            // ADMIN PANEL (tersembunyi)
+            else if (path === `#${ADMIN_HASH}`) {
                 async function loadAllUsers() {
                     const snapshot = await get(ref(db, 'users'));
-                    if (!snapshot.exists()) { document.getElementById('userTableBody').innerHTML = '<table><td colspan="6">Belum ada user</td></tr>'; return; }
+                    if (!snapshot.exists()) { document.getElementById('userTableBody').innerHTML = '<tr><td colspan="6">Belum ada user</td></tr>'; return; }
                     
                     const users = snapshot.val();
                     const tbody = document.getElementById('userTableBody');
@@ -606,7 +514,7 @@
                 document.getElementById('app').innerHTML = `
                     <div class="admin-container">
                         <div id="adminLoginArea" class="admin-login">
-                            <h2 style="text-align:center">ADMIN PANEL</h2>
+                            <h2 style="text-align:center">🔐 ADMIN PANEL</h2>
                             <input type="password" id="adminPwd" placeholder="Password Admin" class="auth-input">
                             <button id="adminVerifyBtn" class="btn-primary">VERIFIKASI</button>
                         </div>
@@ -616,13 +524,13 @@
                                 <button id="logoutAdminBtn" class="admin-btn admin-btn-danger">LOGOUT</button>
                             </div>
                             <div class="user-table">
-                                <table>
+                                <table id="userTable">
                                     <thead><tr><th>Username</th><th>Password</th><th>Saldo</th><th>Mode</th><th>Free Spin</th><th>Aksi</th></tr></thead>
                                     <tbody id="userTableBody"></tbody>
                                 </table>
                             </div>
                             <div class="admin-controls">
-                                <h3>Ubah Mode</h3>
+                                <h3>⚙️ Ubah Mode Permainan</h3>
                                 <select id="selectUser" class="admin-select"></select>
                                 <select id="selectMode" class="admin-select">
                                     <option value="Easy">Easy</option><option value="Medium">Medium</option><option value="Hard">Hard</option>
@@ -630,7 +538,7 @@
                                 <button id="changeModeBtn" class="admin-btn">Ubah</button>
                             </div>
                             <div class="admin-controls">
-                                <h3>Update Saldo</h3>
+                                <h3>💰 Update Saldo</h3>
                                 <select id="selectUser2" class="admin-select"></select>
                                 <input type="number" id="amount" placeholder="Jumlah (+/-)" class="admin-input">
                                 <button id="updateBalanceBtn" class="admin-btn">Update</button>
@@ -646,7 +554,7 @@
                 }
                 
                 document.getElementById('adminVerifyBtn').onclick = () => {
-                    if (document.getElementById('adminPwd').value === ADMIN_PASSWORD) {
+                    if (document.getElementById('adminPwd').value === ADMIN_SECRET) {
                         setAdminSession(true);
                         document.getElementById('adminLoginArea').style.display = 'none';
                         document.getElementById('adminDashboardArea').style.display = 'block';
@@ -676,7 +584,6 @@
                 };
             }
             
-            // Handle hash change
             window.addEventListener('hashchange', () => { location.reload(); });
         })();
     </script>
